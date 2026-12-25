@@ -9,16 +9,26 @@ I'm interested in embedded systems, microcontrollers, and low-level programming.
 - 💻 Building projects using Embedded C
 - 🎯 Working towards a career in Embedded Systems Development
 
-### Technical Focus
+### Skills & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C" />
-  <img src="https://img.shields.io/badge/ARM7-1F6FEB?style=for-the-badge" alt="ARM7" />
-  <img src="https://img.shields.io/badge/LPC2129-0A7EA4?style=for-the-badge" alt="LPC2129" />
-  <img src="https://img.shields.io/badge/Embedded%20Systems-173B57?style=for-the-badge" alt="Embedded Systems" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+**Programming**
+- C Programming
+- Embedded C (learning and practicing)
+
+**Microcontrollers**
+- ARM7 – LPC2129 / LPC2148
+
+**Embedded Concepts & Interfacing**
+- GPIO and LED interfacing
+- UART communication
+- Interrupts and timers
+- ADC, LCD and keypad interfacing
+
+**Development Tools**
+- Keil uVision
+- Flash Magic
+- Proteus
+- Git and GitHub
 
 ### Featured Projects
 
