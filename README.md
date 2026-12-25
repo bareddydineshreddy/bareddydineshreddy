@@ -1,5 +1,3 @@
-![Dinesh Reddy - Embedded Systems Profile Banner](profile%20banner.png)
-
 # Hi, I'm Dinesh Reddy 👋
 
 ### Embedded Systems Developer | Electronics & Communication Engineering
