@@ -11,24 +11,37 @@ I'm interested in embedded systems, microcontrollers, and low-level programming.
 
 ### Skills & Tools
 
-**Programming**
-- C Programming
-- Embedded C (learning and practicing)
+**Programming & Microcontrollers**
 
-**Microcontrollers**
-- ARM7 – LPC2129 / LPC2148
+<p>
+  <img src="https://img.shields.io/badge/C_Programming-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C Programming" />
+  <img src="https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C" />
+  <img src="https://img.shields.io/badge/ARM7-1F6FEB?style=for-the-badge" alt="ARM7" />
+  <img src="https://img.shields.io/badge/LPC2129-0A7EA4?style=for-the-badge" alt="LPC2129" />
+  <img src="https://img.shields.io/badge/LPC2148-0A7EA4?style=for-the-badge" alt="LPC2148" />
+</p>
 
 **Embedded Concepts & Interfacing**
-- GPIO and LED interfacing
-- UART communication
-- Interrupts and timers
-- ADC, LCD and keypad interfacing
+
+<p>
+  <img src="https://img.shields.io/badge/GPIO-2E8B57?style=for-the-badge" alt="GPIO" />
+  <img src="https://img.shields.io/badge/UART-2E8B57?style=for-the-badge" alt="UART" />
+  <img src="https://img.shields.io/badge/Interrupts-2E8B57?style=for-the-badge" alt="Interrupts" />
+  <img src="https://img.shields.io/badge/Timers-2E8B57?style=for-the-badge" alt="Timers" />
+  <img src="https://img.shields.io/badge/ADC-2E8B57?style=for-the-badge" alt="ADC" />
+  <img src="https://img.shields.io/badge/LCD-2E8B57?style=for-the-badge" alt="LCD" />
+  <img src="https://img.shields.io/badge/Keypad-2E8B57?style=for-the-badge" alt="Keypad" />
+</p>
 
 **Development Tools**
-- Keil uVision
-- Flash Magic
-- Proteus
-- Git and GitHub
+
+<p>
+  <img src="https://img.shields.io/badge/Keil_uVision-007ACC?style=for-the-badge" alt="Keil uVision" />
+  <img src="https://img.shields.io/badge/Flash_Magic-555555?style=for-the-badge" alt="Flash Magic" />
+  <img src="https://img.shields.io/badge/Proteus-006699?style=for-the-badge" alt="Proteus" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 ### Featured Projects
 
